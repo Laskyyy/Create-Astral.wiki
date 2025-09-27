@@ -16,7 +16,7 @@ In order to take full advantage of this repository, you will need to set up pack
 
 Instructions for both of these can be found in the [Dev environment setup](https://github.com/Laskyyy/Create-Astral/wiki/Dev-environment-setup) section.
 
-After you've done that, please take a look at the documentation for specific types of contribution, depending on what your goal is.
+After you've done that, please take a look at the documentation for specific types of contribution, depending on what your goal is. All categories relating to contribution can be found on the sidebar on the right of the page.
 
 ## Locations that may be of interest
 
