@@ -4,7 +4,7 @@
 
 ...for all contributors to reference
 
-* [*[Git]*](https://github.com/Laskyyy/Create-Astral/wiki/Git)
+* [Git](https://github.com/Laskyyy/Create-Astral/wiki/Git)
     * [*[Forking the repository]*](https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository)
     * [*[Cloning your fork locally]*](https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally)
     * [*[Naming branches]*](https://github.com/Laskyyy/Create-Astral/wiki/Naming-branches)
