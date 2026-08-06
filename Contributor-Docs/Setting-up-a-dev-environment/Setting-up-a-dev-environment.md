@@ -9,4 +9,12 @@ There are three main parts to this:
 * [Setting up a game instance](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-game-instance)
 * [Running the packwiz server](https://github.com/Laskyyy/Create-Astral/wiki/Running-the-packwiz-server)
 
-After completing the above three steps, feel free to proceed with doing your actual contributions.
+## I've set up my developer environment, what now?
+
+Depends on the type of contribution you want to make - that's where the other categories come in.
+
+If you want to contribute **code or similar**, check out [Code contributions](https://github.com/Laskyyy/Create-Astral/wiki/Code-contributions).
+
+If you're contributing assets, such as **textures, models, or sounds**, then have a look at [Asset contributions](https://github.com/Laskyyy/Create-Astral/wiki/Asset-contributions).
+
+If you're here to improve the accessibility of the pack, such as **translating**, browse around [Accessibility contributions](https://github.com/Laskyyy/Create-Astral/wiki/Accessibility).
