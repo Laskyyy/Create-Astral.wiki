@@ -1,5 +1,3 @@
-# Contributor Docs
-
 ...for all contributors to reference
 
 ## Navigation

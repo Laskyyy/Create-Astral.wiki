@@ -1,5 +1,3 @@
-# Setting up a dev environment
-
 This repository's primary modpack development tool is packwiz. It stores metadata for external files in `.pw.toml` files, most of which are mods.
 
 Without setting up packwiz properly, you will have to manually download every mod that the modpack uses from CurseForge when you test your changes.
