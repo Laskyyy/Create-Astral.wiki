@@ -32,4 +32,4 @@
 
 ...for repository maintainers to reference
 
-> The sidebar is currently documenting the status of the wiki rewrite - any article in italics has not been rewritten, and those in [italics and square brackets] haven't even been started at all!
+> The sidebar is currently documenting the status of the wiki rewrite - any article in *italics* has not been rewritten, and those in *[italics and square brackets]* haven't even been started at all!
