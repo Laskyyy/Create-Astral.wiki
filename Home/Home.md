@@ -19,3 +19,5 @@ It is recommended to open each of these in a new tab (often by middle-clicking) 
 > ### Under construction!
 > 
 > This contributor wiki is currently being worked on as we migrate most of the information from [CODE_STYLE.md](https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/CODE_STYLE.md) and [CONTRIBUTING.md](https://github.com/Laskyyy/Create-Astral/blob/Astral-Experimental/CONTRIBUTING.md) to here. Please check back later, and in the meantime, all information can be found in those two aforementioned files on the repository.
+>
+> The sidebar is currently documenting the status - any article in *italics* has not been rewritten, and those in *[italics and square brackets]* haven't even been started at all!
