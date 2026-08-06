@@ -4,6 +4,13 @@
 
 ...for all contributors to reference
 
+* [Git](https://github.com/Laskyyy/Create-Astral/wiki/Git)
+    * [Forking the repository](https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository)
+    * [Cloning your fork locally](https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally)
+    * [Naming branches](https://github.com/Laskyyy/Create-Astral/wiki/Naming-branches)
+    * [Opening pull requests](https://github.com/Laskyyy/Create-Astral/wiki/Opening-pull-requests)
+    * [Using SSH and signing commits](https://github.com/Laskyyy/Create-Astral/wiki/Using-SSH-and-signing-commits)
+
 * [Setting up a dev environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-dev-environment)
     * [Setting up a code environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-code-environment)
     * [Setting up a game instance](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-game-instance)
