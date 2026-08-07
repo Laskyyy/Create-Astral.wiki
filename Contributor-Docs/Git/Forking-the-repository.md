@@ -1,9 +1,4 @@
-<p style="text-align:left;">
-    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a>
-    <span style="float:right;">
-        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally">Cloning your fork locally</a> ⇒
-    </span>
-</p>
+⇐ Previous page: [Git](Git)
 
 ---
 
@@ -36,15 +31,4 @@ Done! Now we'll move on to setting up a clone of this remote fork on your own ma
 
 ---
 
-<p style="text-align:left;">
-    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a>
-    <span style="float:right;">
-        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally">Cloning your fork locally</a> ⇒
-    </span>
-</p>
-
----
-
-<p style="text-align:right;">
-  Test
-</p>
+Next page: [Cloning your fork locally](Cloning-your-fork-locally) ⇒
