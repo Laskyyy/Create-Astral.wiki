@@ -6,11 +6,11 @@
 
 ### In this category:
 
-* [Forking the repository](https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository)
-* [Cloning your fork locally](https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally)
-* [Naming branches](https://github.com/Laskyyy/Create-Astral/wiki/Naming-branches)
-* [Opening pull requests](https://github.com/Laskyyy/Create-Astral/wiki/Opening-pull-requests)
-* [Using SSH and signing commits](https://github.com/Laskyyy/Create-Astral/wiki/Using-SSH-and-signing-commits)
+* [Forking the repository](Forking-the-repository)
+* [Cloning your fork locally](Cloning-your-fork-locally)
+* [Naming branches](Naming-branches)
+* [Opening pull requests](Opening-pull-requests)
+* [Using SSH and signing commits](Using-SSH-and-signing-commits)
 
 ### On this page:
 
@@ -84,7 +84,7 @@ git config --global user.name "The-Shortman"
 git config --global user.email "78680166+The-Shortman@users.noreply.github.com"
 ```
 
-For a more advanced Git setup beyond the above steps, including a way to setup your configs to avoid impersonation, refer to [Using SSH and signing commits](https://github.com/Laskyyy/Create-Astral/wiki/Using-SSH-and-signing-commits).
+For a more advanced Git setup beyond the above steps, including a way to setup your configs to avoid impersonation, refer to [Using SSH and signing commits](Using-SSH-and-signing-commits).
 
 For now, however, that isn't necessary, and you can revisit it later.
 

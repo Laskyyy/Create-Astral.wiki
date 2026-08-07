@@ -10,29 +10,29 @@
 
 ### In this category:
 
-* [Git](https://github.com/Laskyyy/Create-Astral/wiki/Git)
-    * [Forking the repository](https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository)
-    * [Cloning your fork locally](https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally)
-    * [Naming branches](https://github.com/Laskyyy/Create-Astral/wiki/Naming-branches)
-    * [Opening pull requests](https://github.com/Laskyyy/Create-Astral/wiki/Opening-pull-requests)
-    * [Using SSH and signing commits](https://github.com/Laskyyy/Create-Astral/wiki/Using-SSH-and-signing-commits)
+* [Git](Git)
+    * [Forking the repository](Forking-the-repository)
+    * [Cloning your fork locally](Cloning-your-fork-locally)
+    * [Naming branches](Naming-branches)
+    * [Opening pull requests](Opening-pull-requests)
+    * [Using SSH and signing commits](Using-SSH-and-signing-commits)
 
-* [Setting up a dev environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-dev-environment)
-    * [Setting up a code environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-code-environment)
-    * [Setting up a game instance](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-game-instance)
-    * [Running the packwiz server](https://github.com/Laskyyy/Create-Astral/wiki/Running-the-packwiz-server)
+* [Setting up a dev environment](Setting-up-a-dev-environment)
+    * [Setting up a code environment](Setting-up-a-code-environment)
+    * [Setting up a game instance](Setting-up-a-game-instance)
+    * [Running the packwiz server](Running-the-packwiz-server)
 
-* [Code contributions](https://github.com/Laskyyy/Create-Astral/wiki/Code-contributions)
-    * [Code Style](https://github.com/Laskyyy/Create-Astral/wiki/Code-style)
-        * [Naming variables](https://github.com/Laskyyy/Create-Astral/wiki/Naming-variables)
-        * [Writing scripts](https://github.com/Laskyyy/Create-Astral/wiki/Writing-scripts)
-        * [Type checking](https://github.com/Laskyyy/Create-Astral/wiki/Type-checking)
+* [Code contributions](Code-contributions)
+    * [Code Style](Code-style)
+        * [Naming variables](Naming-variables)
+        * [Writing scripts](Writing-scripts)
+        * [Type checking](Type-checking)
 
-* [Asset contributions](https://github.com/Laskyyy/Create-Astral/wiki/Asset-contributions)
+* [Asset contributions](Asset-contributions)
 
-* [Accessibility contributions](https://github.com/Laskyyy/Create-Astral/wiki/Accessibility)
-    * [Internationalisation and localisation support](https://github.com/Laskyyy/Create-Astral/wiki/Internationalisation-and-localisation-support)
-    * [Translating](https://github.com/Laskyyy/Create-Astral/wiki/Translating)
+* [Accessibility contributions](Accessibility)
+    * [Internationalisation and localisation support](Internationalisation-and-localisation-support)
+    * [Translating](Translating)
 
 ### On this page:
 
@@ -91,25 +91,25 @@ The sections in the standard contributor docs are split up into categories, depe
 
 Welcome!
 
-Start with [Git](https://github.com/Laskyyy/Create-Astral/wiki/Git) if you're completely new to software development. After you've completed that section, move on to [Setting up a dev environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-dev-environment).
+Start with [Git](Git) if you're completely new to software development. After you've completed that section, move on to [Setting up a dev environment](Setting-up-a-dev-environment).
 
 ### I know my way around Git, but how do I set up the development environment?
 
-We'd recommend taking a peep at the [Naming branches](https://github.com/Laskyyy/Create-Astral/wiki/Naming-branches) section of the Git category, so you know what we expect from pull requests.
+We'd recommend taking a peep at the [Naming branches](Naming-branches) section of the Git category, so you know what we expect from pull requests.
 
-Start with [Setting up a dev environment](https://github.com/Laskyyy/Create-Astral/wiki/Setting-up-a-dev-environment) if you've already forked this repository and cloned your fork locally. This section takes you through the process of getting a packwiz server and game instance running.
+Start with [Setting up a dev environment](Setting-up-a-dev-environment) if you've already forked this repository and cloned your fork locally. This section takes you through the process of getting a packwiz server and game instance running.
 
-Maybe have a browse of the rest of the [Git](https://github.com/Laskyyy/Create-Astral/wiki/Git) category anyway, there may still be some more advanced things there which you might learn from!
+Maybe have a browse of the rest of the [Git](Git) category anyway, there may still be some more advanced things there which you might learn from!
 
 ### I've set up my developer environment, what now?
 
 Depends on the type of contribution you want to make - that's where the other categories come in.
 
-If you want to contribute **code or similar**, check out [Code contributions](https://github.com/Laskyyy/Create-Astral/wiki/Code-contributions).
+If you want to contribute **code or similar**, check out [Code contributions](Code-contributions).
 
-If you're contributing assets, such as **textures, models, or sounds**, then have a look at [Asset contributions](https://github.com/Laskyyy/Create-Astral/wiki/Asset-contributions).
+If you're contributing assets, such as **textures, models, or sounds**, then have a look at [Asset contributions](Asset-contributions).
 
-If you're here to improve the accessibility of the pack, such as **translating**, browse around [Accessibility contributions](https://github.com/Laskyyy/Create-Astral/wiki/Accessibility).
+If you're here to improve the accessibility of the pack, such as **translating**, browse around [Accessibility contributions](Accessibility).
 
 ---
 
