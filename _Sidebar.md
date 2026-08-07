@@ -6,8 +6,9 @@
 
 * [Git](Git)
     * [Forking the repository](Forking-the-repository)
-    * *[Cloning your fork locally]*
-    * *[Using SSH and signing commits]*
+    * [Cloning](Cloning)
+        * [Cloning with HTTPS](Cloning-with-HTTPS)
+        * *[Cloning with SSH]*
     * *[Naming branches]*
     * *[Opening pull requests]*
 

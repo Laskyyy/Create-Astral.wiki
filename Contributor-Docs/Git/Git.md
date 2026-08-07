@@ -7,8 +7,9 @@
 ### In this category:
 
 * [Forking the repository](Forking-the-repository)
-* [Cloning your fork locally](Cloning-your-fork-locally)
-* [Using SSH and signing commits](Using-SSH-and-signing-commits)
+* [Cloning](Cloning)
+  * [Cloning with HTTPS](Cloning-with-HTTPS)
+  * [Cloning with SSH](Cloning-with-SSH)
 * [Naming branches](Naming-branches)
 * [Opening pull requests](Opening-pull-requests)
 
@@ -95,10 +96,6 @@ As an example using my GitHub username and 'noreply' email (this is an example, 
 git config --global user.name "The-Shortman"
 git config --global user.email "78680166+The-Shortman@users.noreply.github.com"
 ```
-
-For a more advanced Git setup beyond the above steps, including a way to setup your configs to avoid impersonation, refer to [Using SSH and signing commits](Using-SSH-and-signing-commits).
-
-For now, however, that isn't necessary, and you can revisit it later.
 
 ---
 
