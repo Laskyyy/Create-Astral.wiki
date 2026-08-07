@@ -42,3 +42,9 @@ Done! Now we'll move on to setting up a clone of this remote fork on your own ma
         Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Cloning-your-fork-locally">Cloning your fork locally</a> ⇒
     </span>
 </p>
+
+---
+
+<p style="text-align:right;">
+  Test
+</p>
