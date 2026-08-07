@@ -1,3 +1,12 @@
+<p style="text-align:left;">
+    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Contributor-Docs">Contributor Docs</a>
+    <span style="float:right;">
+        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository">Forking the repository</a> ⇒
+    </span>
+</p>
+
+---
+
 ## Navigation
 
 ### In this category:
@@ -81,3 +90,12 @@ git config --global user.email "78680166+The-Shortman@users.noreply.github.com"
 ```
 
 For a more advanced Git setup beyond the above steps, including a way to setup your configs to avoid impersonation, refer to [Using SSH and signing commits](https://github.com/Laskyyy/Create-Astral/wiki/Using-SSH-and-signing-commits).
+
+---
+
+<p style="text-align:left;">
+    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Contributor-Docs">Contributor Docs</a>
+    <span style="float:right;">
+        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Forking-the-repository">Forking the repository</a> ⇒
+    </span>
+</p>

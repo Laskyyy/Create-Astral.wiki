@@ -1,5 +1,16 @@
 ...for all contributors to reference
 
+---
+
+<p style="text-align:left;">
+    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki">Home</a>
+    <span style="float:right;">
+        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a> ⇒
+    </span>
+</p>
+
+---
+
 ## Navigation
 
 ### In this category:
@@ -105,3 +116,11 @@ If you're contributing assets, such as **textures, models, or sounds**, then hav
 
 If you're here to improve the accessibility of the pack, such as **translating**, browse around [Accessibility contributions](https://github.com/Laskyyy/Create-Astral/wiki/Accessibility).
 
+---
+
+<p style="text-align:left;">
+    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki">Home</a>
+    <span style="float:right;">
+        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a> ⇒
+    </span>
+</p>
