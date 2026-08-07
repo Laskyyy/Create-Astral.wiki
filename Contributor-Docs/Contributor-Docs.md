@@ -2,12 +2,7 @@
 
 ---
 
-<p style="text-align:left;">
-    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki">Home</a>
-    <span style="float:right;">
-        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a> ⇒
-    </span>
-</p>
+⇐ Previous page: [Home](https://github.com/Laskyyy/Create-Astral/wiki)
 
 ---
 
@@ -118,9 +113,4 @@ If you're here to improve the accessibility of the pack, such as **translating**
 
 ---
 
-<p style="text-align:left;">
-    ⇐ Previous page: <a href="https://github.com/Laskyyy/Create-Astral/wiki">Home</a>
-    <span style="float:right;">
-        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Git">Git</a> ⇒
-    </span>
-</p>
+Next page: [Git](Git) ⇒
