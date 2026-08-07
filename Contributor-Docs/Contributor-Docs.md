@@ -13,9 +13,9 @@
 * [Git](Git)
     * [Forking the repository](Forking-the-repository)
     * [Cloning your fork locally](Cloning-your-fork-locally)
+    * [Using SSH and signing commits](Using-SSH-and-signing-commits)
     * [Naming branches](Naming-branches)
     * [Opening pull requests](Opening-pull-requests)
-    * [Using SSH and signing commits](Using-SSH-and-signing-commits)
 
 * [Setting up a dev environment](Setting-up-a-dev-environment)
     * [Setting up a code environment](Setting-up-a-code-environment)

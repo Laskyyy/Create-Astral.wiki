@@ -1,4 +1,4 @@
-⇐ Previous page: [Using SSH and signing commits](Using-SSH-and-signing-commits)
+⇐ Previous page: [Opening pull requests](Opening-pull-requests)
 
 ---
 
