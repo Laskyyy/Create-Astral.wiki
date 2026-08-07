@@ -24,9 +24,4 @@ It is recommended to open each of these in a new tab (often by middle-clicking) 
 
 ---
 
-<p style="text-align:left;">
-    This is the first page!
-    <span style="float:right;">
-        Next page: <a href="https://github.com/Laskyyy/Create-Astral/wiki/Contributor-Docs">Contributor Docs</a> ⇒
-    </span>
-</p>
+Next page: [Contributor Docs](Contributor-Docs) ⇒
