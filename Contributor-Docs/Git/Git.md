@@ -64,9 +64,21 @@ The rest of this documentation will assume you're using VSCode/ium as your IDE.
 
 Now that you have Git installed, open your terminal if you're on Linux or macOS, or search for the application 'Git Bash' if you're on Windows.
 
-For this step you'll need to know the **username** (not display name!) and **public email address** of your GitHub account. Go to your account settings, then under the Access category, select Emails.
+For this step you'll need to know the **username** (not display name!) and **public email address** of your GitHub account.
+
+As for the username, it is the **bold** name when you click on your GitHub profile icon in the top right of the website.
+
+![GitHub username](images/username.png)
+
+As for the email, go to your account settings, then under the Access category, select Emails.
+
+![Account settings](images/account_settings.png)
+
+![Emails](images/emails.png)
 
 If you have "Keep my email addresses private" enabled, you will need to use the 'noreply' email address in bold underneath that toggle option. Mine would be `78680166+The-Shortman@users.noreply.github.com`, for example.
+
+![Private email](images/private_email.png)
 
 If this isn't enabled and you wish to not have your real email address attached to your account, enable the option now, and copy the bold 'noreply' email.
 
