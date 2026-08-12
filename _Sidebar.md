@@ -8,7 +8,8 @@
     * [Forking the repository](Forking-the-repository)
     * [Cloning](Cloning)
         * [Cloning with HTTPS](Cloning-with-HTTPS)
-        * *[Cloning with SSH]*
+        * [Cloning with SSH](Cloning-with-SSH)
+    * *[Setting the upstream repository]*
     * *[Naming branches]*
     * *[Opening pull requests]*
 

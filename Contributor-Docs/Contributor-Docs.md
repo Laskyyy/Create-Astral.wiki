@@ -12,8 +12,10 @@
 
 * [Git](Git)
     * [Forking the repository](Forking-the-repository)
-    * [Cloning your fork locally](Cloning-your-fork-locally)
-    * [Cloning with SSH](Cloning-with-SSH)
+    * [Cloning](Cloning)
+        * [Cloning with HTTPS](Cloning-with-HTTPS)
+        * [Cloning with SSH](Cloning-with-SSH)
+    * [Setting the upstream repository](Setting-the-upstream-repository)
     * [Naming branches](Naming-branches)
     * [Opening pull requests](Opening-pull-requests)
 

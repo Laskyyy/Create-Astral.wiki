@@ -10,6 +10,7 @@
 * [Cloning](Cloning)
   * [Cloning with HTTPS](Cloning-with-HTTPS)
   * [Cloning with SSH](Cloning-with-SSH)
+* [Setting the upstream repository](Setting-the-upstream-repository)
 * [Naming branches](Naming-branches)
 * [Opening pull requests](Opening-pull-requests)
 
@@ -86,15 +87,15 @@ If this isn't enabled and you wish to not have your real email address attached 
 Now, do the following commands in the terminal or in Git Bash (make sure to replace the words in square brackets with the correct values as you found earlier):
 
 ```bash
-git config --global user.name "[YOUR GITHUB USERNAME]"
-git config --global user.email "[YOUR GITHUB PUBLIC EMAIL]"
+git config set --global user.name "[YOUR GITHUB USERNAME]"
+git config set --global user.email "[YOUR GITHUB PUBLIC EMAIL]"
 ```
 
 As an example using my GitHub username and 'noreply' email (this is an example, don't use these values, use your own!):
 
 ```bash
-git config --global user.name "The-Shortman"
-git config --global user.email "78680166+The-Shortman@users.noreply.github.com"
+git config set --global user.name "The-Shortman"
+git config set --global user.email "78680166+The-Shortman@users.noreply.github.com"
 ```
 
 ---

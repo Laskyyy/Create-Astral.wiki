@@ -21,7 +21,7 @@ Using Git over HTTPS is easier to get going with, however can be a bit more diff
 
 This method describes setup specifically using VSCodium or VSCode.
 
-Make a new folder where you would like to store your Git repositories. Make note of where it is. A recommended place is in a local Documents folder. Make sure it isn't on a cloud-synced folder, as Windows 11 tends to be sneaky with that type of thing.
+Make a new folder where you would like to store your Git repositories. I recommend naming it something along the lines of `git-repos` (cloning the repository will automatically make a `Create-Astral` folder inside there). Make note of where it is. A recommended place is in a **local** Documents folder. Make sure it **isn't on a cloud-synced folder**, as Windows 11 tends to be sneaky with that type of thing.
 
 Open VSCodium. On the Welcome Page, select "Clone Git repository...".
 
@@ -61,17 +61,17 @@ HTTPS comes with a few downsides:
 
 > **Credentials required for pushing**
 > 
-> While it's easy to pull commits from the remote repository over HTTPS, if you want to push your changes, you'll have to set up some additional form of verifying that you have the rights to push changes to the remote repository. This often gets messy as there's no single standard for this process.
+> While it's easy to *pull* commits from the remote repository over HTTPS, if you want to *push* your changes, you'll have to set up some additional form of verifying that you have the rights to push changes to the remote repository. This often gets messy as there's no single standard for this process.
 >
 > In order to do this on GitHub, you'll need an additional tool, such as Git Credential Manager (GCM). If you want, you can read more about how to authenticate for pushing over HTTPS on the [GitHub Docs](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git).
 
 > **GPG key required to sign commits**
 >
-> If you end up cryptographically signing commits (which you should!), if you aren't using SSH, the only other way to sign your commits is using a GNU Privacy Guard (GPG) key.
+> If you end up cryptographically signing commits (which you should!) to verify that it is, in fact, *you* making those commits, if you aren't using SSH, the only other way to sign your commits is using a GNU Privacy Guard (GPG) key.
 >
 > You can set up and use a GPG key for signing commits, and documentation can be found [here](https://docs.github.com/en/authentication/managing-commit-signature-verification/generating-a-new-gpg-key).
 
-On the flip side, if you set up Git to use SSH instead, both of these problems will be handled without any further setup beyond setting up SSH itself.
+On the flip side, if you set up Git to use SSH instead, both of these problems will be handled without any further setup beyond setting up SSH itself. It's also fully built-in to Git, so it works anywhere, not just on GitHub.
 
 Also, if you're already using an SSH key outside of Git to access other remote servers securely, you might as well use SSH for Git too.
 
