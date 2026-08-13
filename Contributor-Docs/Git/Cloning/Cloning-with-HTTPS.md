@@ -53,7 +53,7 @@ The link should look like `https://github.com/<YOUR_USERNAME>/Create-Astral.git`
 
 Wait for it to finish downloading, and there will be a new folder inside that folder you made earlier. Open that with VSCodium.
 
-![Opening folder with VSCodium](images/opening-folder-with-vscodium.png)
+![Opening folder with VSCodium](images/opening_folder_with_vscodium.png)
 
 ## Caveats of using HTTPS for cloning
 

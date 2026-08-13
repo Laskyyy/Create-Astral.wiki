@@ -38,11 +38,11 @@ It is, however, likely that OpenSSH is not active on your system. In this case, 
 
 - Click the **Start** button (or hit the **Windows key**), then click **Settings**. Then, click on the **Apps** category.
 
-![Windows apps settings](images/windows-apps-settings.png)
+![Windows apps settings](images/windows_apps_settings.png)
 
 - Click on the big `+` symbol next to **Add a feature** at the top of the **Optional Features** window. It will open a window looking like below.
 
-![Windows optional features](images/windows-optional-features.png)
+![Windows optional features](images/windows_optional_features.png)
 
 - Scroll down to **OpenSSH Client**, check the box, and click **Install (1)**.
 
@@ -58,7 +58,7 @@ Open your terminal on macOS or Linux, or open PowerShell or Windows Terminal on 
 
 The terminal will ask you where you want to save the key pair. The default location is fine (`[home directory]/.ssh/id_ed25519`) so just hit enter.
 
-![SSH Keygen](images/ssh-keygen.png)
+![SSH Keygen](images/ssh_keygen.png)
 
 You'll also be prompted for a password. If you want the extra security, feel free to give it a password, however you'll be asked to use it every time you use the key, including when you push commits later on. It's perfectly fine to leave the password blank, however that means the private key will remain unencrypted in your user space. Ultimately, the decision is yours.
 
@@ -76,11 +76,11 @@ Identify which key is your **public** key. This should be the file ending in `.p
 
 Log in to GitHub and go to your account settings. Find the **SSH and GPG keys** option.
 
-![SSH and GPG keys](images/ssh-and-gpg-keys.png)
+![SSH and GPG keys](images/ssh_and_gpg_keys.png)
 
 Next to the **SSH keys** title, there is a green "New SSH key" button. Click on it.
 
-![New SSH key](images/new-ssh-key.png)
+![New SSH key](images/new_ssh_key.png)
 
 Give it a **Title**, something along the lines of `[device]-ed25519-[date]` so you know exactly what it's for, and when it was generated.
 
@@ -88,15 +88,15 @@ Under **Key type**, leave it as **Authentication Key**. We'll come back to this 
 
 Under **Key**, paste the public key you copied earlier. Click the green "Add SSH key" button.
 
-![Adding new SSH key](images/add-new-ssh-key.png)
+![Adding new SSH key](images/add_new_ssh_key.png)
 
 Back at the list of SSH keys, click the "New SSH key" button again and do the same steps as above, but this time, under **Key type**, set it to **Signing Key**. Once again, paste your public key in the big text box, and click the green "Add SSH key" button.
 
-![Signing key](images/signing-key.png)
+![Signing key](images/signing_key.png)
 
 You should now have an Authentication Key and a Signing Key (which should have the same public key). In the screenshot below, I have one pair for my desktop, and another pair for my laptop.
 
-![Complete SSH pairs](images/ssh-keys-complete.png)
+![Complete SSH pairs](images/ssh_keys_complete.png)
 
 ## Test the SSH connection
 
@@ -178,7 +178,7 @@ Use `Ctrl+shift+V` to paste the SSH link into your terminal if you don't want to
 
 Wait for it to finish downloading, and there will be a new folder named `Create-Astral` inside that folder you made earlier. Open that with VSCodium.
 
-![Opening folder with VSCodium](images/opening-folder-with-vscodium.png)
+![Opening folder with VSCodium](images/opening_folder_with_vscodium.png)
 
 ## Migrating your repository from HTTPS to SSH
 
