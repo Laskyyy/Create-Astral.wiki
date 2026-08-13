@@ -76,7 +76,7 @@ Identify which key is your **public** key. This should be the file ending in `.p
 
 Log in to GitHub and go to your account settings. Find the **SSH and GPG keys** option.
 
-![SSH and GPG keys](images/ssh_and_gpg_keys.png)
+![SSH and GPG keys](images/ssh_gpg_keys.png)
 
 Next to the **SSH keys** title, there is a green "New SSH key" button. Click on it.
 
