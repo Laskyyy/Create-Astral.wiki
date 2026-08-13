@@ -199,11 +199,9 @@ git remote -v
 It will look similar to this:
 
 ```
-origin https://codeberg.org/knut/foobar.git (fetch)
-origin https://codeberg.org/knut/foobar.git (push)
+origin https://github.com/username/Create-Astral.git (fetch)
+origin https://github.com/username/Create-Astral.git (push)
 ```
-
-You might be using a different name than origin for your repository. If you do, remember to use that different name in the following steps.
 
 3. Run `git remote set-url` command followed by the remote name and the remote’s URL:
 
