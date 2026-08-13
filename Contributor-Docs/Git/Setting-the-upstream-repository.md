@@ -26,6 +26,24 @@ When you fork a repository, you usually get the 'default branch', in this case `
 
 For this reason, you can tell Git on your computer to use the *upstream* branch as a remote. If you migrated from HTTPS to SSH transfer in the [last article](Cloning-with-SSH#migrating-your-repository-from-https-to-ssh), you'll be familiar with switching the `origin` remote. In this article, you'll add a new remote called `upstream`.
 
+We'll be using a decision process like the following when making new contributions:
+
+```mermaid
+flowchart TD;
+    TypeOfBranch(Are we fixing a bug?);
+    BugfixBranch(Make a new branch based off upstream/main);
+    FeatureBranch(Make a new branch based off upstream/Astral-Experimental);
+    BugfixChanges(Fix the bug);
+    FeatureChanges(Work on the feature);
+    BugfixPush(Push changes to origin/fix/#60;branchname>);
+    FeaturePush(Push changes to origin/feature/#60;branchname>);
+    BugfixPullrequest(Open a pull request to upstream/main);
+    FeaturePullrequest(Open a pull request to upstream/Astral-Experimental);
+
+    TypeOfBranch -->|Yes| BugfixBranch ==> BugfixChanges ==> BugfixPush ==> BugfixPullrequest;
+    TypeOfBranch -.->|No| FeatureBranch ==> FeatureChanges ==> FeaturePush ==> FeaturePullrequest;
+```
+
 ## Adding the upstream remote
 
 1. Open VSCodium's embedded terminal with the following keybind:
