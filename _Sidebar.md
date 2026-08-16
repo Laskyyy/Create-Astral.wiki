@@ -10,7 +10,7 @@
         * [Cloning with HTTPS](Cloning-with-HTTPS)
         * [Cloning with SSH](Cloning-with-SSH)
     * [Setting the upstream repository](Setting-the-upstream-repository)
-    * *[Naming branches]*
+    * [Naming branches](Naming-branches)
     * *[Opening pull requests]*
 
 * [Setting up a dev environment](Setting-up-a-dev-environment)
