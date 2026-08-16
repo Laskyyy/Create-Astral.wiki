@@ -9,7 +9,7 @@
 * [Branching strategies](#branching-strategies)
 * [Making a new branch](#making-a-new-branch)
     * [Making a new branch in VSCodium](#making-a-new-branch-in-vscodium)
-    * [Making a new branch via the command line](#making-a-new-branch-via-the-command-line)
+    * *[Making a new branch via the command line]* (coming soon)
 
 ## Branching strategies
 
