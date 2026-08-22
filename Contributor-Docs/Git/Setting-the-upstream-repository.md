@@ -65,18 +65,18 @@ origin https://github.com/username/Create-Astral.git (fetch)
 origin https://github.com/username/Create-Astral.git (push)
 ```
 
-3. Run `git remote set-url upstream` command followed by the remote URL of Laskyyy's Create: Astral repository:
+3. Run `git remote add upstream` command followed by the remote URL of Laskyyy's Create: Astral repository:
 
 ```sh
 # HTTPS URL
-git remote set-url upstream https://github.com/Laskyyy/Create-Astral.git
+git remote add upstream https://github.com/Laskyyy/Create-Astral.git
 ```
 
 If you have SSH set up, you can alternatively use the SSH link:
 
 ```sh
 # SSH URL
-git remote set-url upstream git@github.com:Laskyyy/Create-Astral.git
+git remote add upstream git@github.com:Laskyyy/Create-Astral.git
 ```
 
 4. Verify that your change was successful:
